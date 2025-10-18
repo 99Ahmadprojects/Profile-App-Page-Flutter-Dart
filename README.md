@@ -1,6 +1,13 @@
-# profile_app
+# Profile App
 
 A new Flutter app that shows the profile of a user.
+
+## Demo
+
+<p align="center">
+  <img src="demo/demo.gif"" width="600" height="300" alt="Demo Preview">
+</p>
+
 
 ## Getting Started
 
